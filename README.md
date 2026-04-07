@@ -1,2 +1,2 @@
 # Elevation-Classification
-Classification of land elevation using Open-Elevation API based on latitude and longitude data
+Project ini bertujuan untuk mengklasifikasikan jenis dataran berdasarkan data koordinat geografis (latitude dan longitude). Dengan memanfaatkan layanan API, yaitu Open-Elevation API, setiap titik koordinat diubah menjadi informasi elevasi (ketinggian permukaan tanah), yang kemudian digunakan untuk menentukan kategori wilayah.
